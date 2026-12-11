@@ -115,3 +115,19 @@ Snapshots are written as individual ZIP files in `.bk/`. This directory is synch
 ## Author
 
 Architecture and product design by [Jonatha Teixeira](https://discerenow.vercel.app/).
+
+## Business analysis behind it
+
+Course production often depends on manual, repetitive steps: content written in Word is copied into authoring tools, reformatted, checked and packaged by hand. DiscereNow Studio redesigns that process. Authors keep working in a familiar tool, while the structured document becomes the single source for web and SCORM outputs — a process-improvement and digitalisation approach rather than a new authoring burden.
+
+The business analysis work behind the product includes:
+
+- **Process analysis and automation** — mapping the document-to-course workflow and automating conversion, packaging and delivery steps that were previously manual.
+- **Requirements analysis** — defining the three-step Import → Design → Deliver journey around how course teams actually produce and hand over content.
+- **Business rules** — encoding document structure, course-block and SCORM packaging rules so outputs are consistent and LMS-ready.
+- **Change-friendly design** — keeping Microsoft Word as the authoring environment reduces adoption friction for subject-matter experts who already write there.
+
+Jonatha L Teixeira — Business Analyst working in digital transformation, organisational change management and process improvement.
+
+- Portfolio: https://jonatha-teixeira-portfolio.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/jonatha-l-teixeira-jlt/
